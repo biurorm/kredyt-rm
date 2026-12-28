@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kredyt hipoteczny w Elblągu i okolicach · Biuro RM Nieruchomości</title>
+<meta name="description" content="Kredyt hipoteczny bez chodzenia po bankach. Ekspert Finansowy w naszym biurze szacuje zdolność, porównuje oferty wielu banków i prowadzi Cię do wypłaty.">
+<link rel="icon" href="img/bank.webp">
+<meta name="theme-color" content="#061a14">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:Clash;src:url(img/clash600.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:Inter;src:url(img/inter-ext.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4}
+@font-face{font-family:Inter;src:url(img/inter.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FEFF}
+/* język wizualny rmnieruchomosci.pl: Clash Display + Inter, butelkowa zieleń ze światłem, szkło, 3D; żółty tylko jako światło, które prowadzi */
+:root{--g:#061a14;--c:#0b2e23;--z:#135D54;--m:#9FE8D4;--y:#FCED2F;--j:#f4f7f5;--t:#10241c;--t2:#4b5d56;--e:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--g);overflow-x:clip}
+body{margin:0;font:400 17px/1.6 Inter,system-ui,sans-serif;color:var(--t);background:var(--j);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Clash,Inter,sans-serif;font-weight:600;letter-spacing:-.02em;word-spacing:.08em;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,4.6vw,64px);text-wrap:balance}
+em{font-style:normal;color:#1f7a68}
+.noc em,.lot em,.biuro em{color:var(--m)}
+p{margin:0}
+a{color:var(--z)}
+section{position:relative;padding:130px 0}
+.noc{color:#fff;background:radial-gradient(ellipse at 22% 0%,#174a3b 0%,#0b2e23 52%,#061a14 100%)}
+.noc a{color:var(--m)}
+.pod{font-size:18px;color:var(--t2);max-width:56ch;margin-top:22px}
+.noc .pod{color:rgba(255,255,255,.74)}
+.linia{position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--m) 30%,var(--y) 60%,transparent);transform:scaleX(0);transform-origin:0 50%;transition:transform 1.5s var(--e)}
+.in>.linia{transform:none}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;font:650 17px/1.2 Inter,sans-serif;padding:19px 30px;border-radius:99px;border:0;cursor:pointer;text-decoration:none;color:var(--g)!important;background:linear-gradient(180deg,#c3f5e8,var(--m) 55%,#7fd9c1);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 14px 34px rgba(4,30,22,.32);transition:translate .35s var(--e),box-shadow .35s;white-space:nowrap}
+.btn:after{content:"";position:absolute;inset:0;border-radius:inherit;animation:puls 2.6s ease-out infinite;pointer-events:none}
+@keyframes puls{0%{box-shadow:0 0 0 0 rgba(120,214,190,.55)}70%,100%{box-shadow:0 0 0 18px rgba(120,214,190,0)}}
+.btn i{font-style:normal;transition:translate .3s}
+.btn:hover{translate:0 -3px;box-shadow:inset 0 1px 0 #fff,0 22px 44px rgba(4,30,22,.4)}
+.btn:hover i{translate:5px 0}
+.szklo{background:rgba(255,255,255,.07);color:#fff!important;box-shadow:inset 0 0 0 1px rgba(159,232,212,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.szklo:after{display:none}.szklo:hover{background:rgba(159,232,212,.16);box-shadow:inset 0 0 0 1px var(--m)}
+.jasny .szklo{color:var(--c)!important;background:#fff;box-shadow:inset 0 0 0 1px #bfe0d6}
+.btn svg{flex:none;animation:dzw 2.6s ease-in-out infinite}
+@keyframes dzw{0%,45%,100%{transform:none}8%,24%{transform:rotate(-15deg)}16%,32%{transform:rotate(15deg)}}
+:focus-visible{outline:3px solid var(--m);outline-offset:4px}
+.jasny :focus-visible{outline-color:var(--z)}
+.gratis{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;line-height:1.35;color:var(--y)}
+.gratis:before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--y);box-shadow:0 0 16px 3px rgba(252,237,47,.7)}
+.cta{margin-top:56px}
+
+/* PASEK */
+.top{position:fixed;left:0;right:0;top:0;z-index:15;color:#fff;transition:background-color .4s}
+.top.tlo{background:rgba(6,26,20,.93);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:none;padding:0 40px}
+.top img{height:42px}
+.top .btn{padding:13px 22px;font-size:16px;background:rgba(6,26,20,.62)}
+
+/* LOT ULICĄ BANKÓW */
+.lot{height:330vh;padding:0;background:var(--g);color:#fff}
+.kadr{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 70% 45%,#174a3b,#0b2e23 50%,#061a14)}
+#lot3d{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.1s}
+#lot3d.jest{opacity:1}
+.zapas{display:none;position:absolute;right:8%;bottom:0;height:80%;width:auto}
+.bez3d .zapas{display:block}
+.kadr:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,26,20,.93) 0%,rgba(6,26,20,.66) 32%,transparent 58%),linear-gradient(0deg,rgba(6,26,20,.7),transparent 26%)}
+.faza{position:absolute;z-index:2;left:max(40px,calc((100vw - 1320px)/2));top:50%;width:min(620px,48vw);transform:translateY(-46%);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s,translate .8s var(--e);translate:0 40px}
+.faza.on{opacity:1;visibility:visible;translate:none}
+h1{font-size:clamp(42px,5.3vw,84px);line-height:1}
+h1 .s{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.06em 0 .14em;margin-bottom:-.14em}
+h1 .s>span{display:inline-block}
+.ruch h1 .s>span{animation:zpod 1.1s var(--e) both;animation-delay:calc(.1s + var(--i)*75ms)}
+@keyframes zpod{from{transform:translateY(115%) rotate(4deg)}}
+.gdzie{font-weight:600;font-size:16px;color:var(--m);margin-bottom:20px}
+.faza .gratis{margin-top:28px}
+.akcje{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.faza h2{font-size:clamp(36px,4.4vw,68px)}.f2{width:min(400px,29vw)}
+.faza p.o{font-size:20px;color:rgba(255,255,255,.82);margin-top:18px;max-width:34ch}
+.przewin{position:absolute;z-index:2;left:50%;bottom:26px;translate:-50% 0;font-size:14px;font-weight:500;color:rgba(255,255,255,.75);display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .4s}
+.przewin:after{content:"";width:1px;height:34px;background:linear-gradient(var(--m),transparent);animation:spada 1.8s ease-in-out infinite;transform-origin:0 0}
+@keyframes spada{0%{transform:scaleY(0)}60%{transform:none;opacity:1}100%{opacity:0}}
+.postep3{position:absolute;z-index:3;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--m),var(--y));transform-origin:0 0;transform:scaleX(0)}
+
+/* TEKST, KTÓRY ZAPALA SIĘ PRZY PRZEWIJANIU */
+.manifest{padding:170px 0 110px;background:var(--g);color:#fff}
+.manifest p.duzy{font:600 clamp(30px,4.3vw,62px)/1.16 Clash,Inter,sans-serif;letter-spacing:-.02em;word-spacing:.08em;max-width:21ch;max-width:min(1100px,100%)}
+.manifest .sl{transition:opacity .35s,color .35s}
+.ruch .manifest .sl{opacity:.16}.ruch .manifest .sl.on{opacity:1}
+.fakty{display:grid;grid-template-columns:repeat(3,1fr);margin-top:100px;border-top:1px solid rgba(159,232,212,.2)}
+.fakty>div{padding:34px 34px 0 0}
+.fakty>div+div{padding-left:34px;border-left:1px solid rgba(159,232,212,.2)}
+.fakty b{display:block;font:600 clamp(48px,6.4vw,96px)/1 Clash,Inter,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.fakty i{font-style:normal}
+.fakty span{display:block;margin-top:14px;color:rgba(255,255,255,.74);max-width:28ch}
+
+.tasma{overflow:hidden;background:var(--g);color:#fff;border-block:1px solid rgba(159,232,212,.16);padding:26px 0}
+.tasma div{display:flex;width:max-content;animation:jedzie 34s linear infinite}
+.tasma span{font:600 26px/1 Clash,Inter,sans-serif;padding:0 34px;display:flex;align-items:center;gap:68px;white-space:nowrap}
+.tasma span:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--y);box-shadow:0 0 14px 2px rgba(252,237,47,.6)}
+@keyframes jedzie{to{transform:translateX(-50%)}}
+
+/* MAKIETA BANKÓW */
+.trasa{display:grid;grid-template-columns:1.5fr .85fr;gap:56px;align-items:center;margin-top:46px}
+.mapa{position:relative;aspect-ratio:1.5;margin:-70px 0 -20px -70px}
+.mapa canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.mapa svg{width:100%}.mapa.jest svg{display:none}
+.ety{position:absolute;left:0;top:0;font-weight:600;font-size:14px;line-height:1;padding:9px 14px;border-radius:99px;background:rgba(6,26,20,.72);box-shadow:inset 0 0 0 1px rgba(159,232,212,.35);white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.mapa:not(.jest) .ety{display:none}
+.tryb{display:grid;grid-template-columns:1fr 1fr;position:relative;padding:6px;border-radius:99px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(159,232,212,.22)}
+.tryb:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:calc(50% - 6px);border-radius:99px;background:var(--m);transition:translate .5s var(--e)}
+.tryb.rm:before{translate:100% 0}
+.tryb button{position:relative;border:0;background:none;color:rgba(255,255,255,.8);font:600 16px/1.2 Inter,sans-serif;padding:16px 6px;cursor:pointer;transition:color .3s}
+.tryb button[aria-pressed=true]{color:var(--g)}
+.ile{border:0;padding:0;margin:26px 0 10px}
+.ile legend{padding:0;font-size:15px;color:rgba(255,255,255,.72);margin-bottom:12px}
+.ile div{display:flex;gap:10px}
+.ile button{width:50px;height:50px;border-radius:16px;border:0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(159,232,212,.22);color:#fff;font:600 19px Clash,Inter,sans-serif;cursor:pointer;transition:background-color .3s,color .3s,translate .3s}
+.ile button:hover{translate:0 -3px}
+.ile button[aria-pressed=true]{background:#fff;color:var(--g)}
+.wynik{list-style:none;margin:0;padding:0}
+.wynik li{display:flex;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(159,232,212,.18);line-height:1.35;animation:wchodzi .5s var(--e) both}
+.wynik li:nth-child(2){animation-delay:.07s}.wynik li:nth-child(3){animation-delay:.14s}
+@keyframes wchodzi{from{opacity:0;transform:translateY(16px)}}
+.wynik b{font:600 48px/1 Clash,Inter,sans-serif;min-width:40px;color:var(--m)}
+
+/* KARUZELA 3D: CZTERY KROKI */
+.karuzela{padding:0;height:360vh}
+.przyp{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:90px 0 36px;perspective:1700px;perspective-origin:50% 40%}
+.kglowa{display:flex;justify-content:space-between;align-items:end;gap:30px;width:100%}
+.licznik{font:600 22px Clash,Inter,sans-serif;color:var(--t2);white-space:nowrap}
+.licznik b{color:var(--c);font-size:44px;font-weight:600}
+.tor{display:flex;gap:34px;padding:38px max(28px,calc((100vw - 1240px)/2 + 28px));width:max-content;transform-style:preserve-3d;will-change:transform}
+.kk{flex:none;width:min(860px,70vw);height:min(56vh,500px);display:grid;grid-template-columns:.92fr 1fr;border-radius:34px;overflow:hidden;color:#fff;background:linear-gradient(150deg,#1c5c4a,#0b2e23 62%);box-shadow:0 40px 80px -20px rgba(6,40,30,.5),inset 0 0 0 1px rgba(159,232,212,.22);will-change:transform}
+.kt{padding:40px 10px 40px 42px;display:flex;flex-direction:column}
+.kt .nr{font:600 84px/.9 Clash,Inter,sans-serif;color:transparent;-webkit-text-stroke:1.5px rgba(159,232,212,.75)}
+.kt h3{font-size:clamp(28px,2.7vw,40px);margin-top:auto}
+.kt h3 small{display:block;font:500 18px/1.4 Inter,sans-serif;letter-spacing:0;word-spacing:0;color:var(--m);margin-top:10px}
+.kt p{margin-top:14px;color:rgba(255,255,255,.78);line-height:1.55}
+.kw{position:relative;display:grid;place-items:center;padding:30px;background:radial-gradient(circle at 60% 40%,rgba(159,232,212,.2),transparent 65%)}
+.ekran{width:100%;max-width:340px;background:#fff;color:var(--t);border-radius:24px;padding:24px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:perspective(900px) rotateY(-13deg) rotateX(6deg)}
+.ekran .tt{font-weight:650;font-size:15px;color:var(--t2);margin-bottom:12px}
+.luk path{fill:none;stroke-width:16;stroke-linecap:round}
+.luk .a{stroke:#e2eeea}.luk .b{stroke:url(#gr);stroke-dasharray:252;stroke-dashoffset:252;transition:stroke-dashoffset 1.8s var(--e) .2s}
+.gra .luk .b{stroke-dashoffset:78}
+.luk text{font:600 21px Clash,Inter,sans-serif;text-anchor:middle;fill:var(--c)}
+.of{display:grid;grid-template-columns:70px 1fr;gap:5px 12px;align-items:center;font-weight:600;font-size:15px;padding:12px;border-radius:16px;margin-bottom:8px;transition:background-color .5s 1.1s,box-shadow .5s 1.1s}
+.of s{display:block;height:7px;border-radius:9px;background:#b9dcd1;transform:scaleX(0);transform-origin:0 0;transition:transform 1s var(--e) calc(.15s*var(--n,1))}
+.of span{grid-row:span 3}
+.gra .of s{transform:none}
+.gra .of.tak{background:#dff7ef;box-shadow:inset 0 0 0 2px #2f8f77}.of.tak s{background:#2f8f77}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{display:flex;align-items:center;gap:14px;font-weight:600;padding:14px 0;border-bottom:1px solid #e4eeea;line-height:1.3}
+.lista li:last-child{border:0}
+.lista li:before{content:"✓";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#1f7a68;color:#fff;font-size:15px;scale:0;transition:scale .5s cubic-bezier(.34,1.7,.5,1) calc(.3s*var(--n))}
+.gra .lista li:before{scale:1}
+.uw{font-size:14px;color:var(--t2)}
+.noc .uw{color:rgba(255,255,255,.62)}
+.kdol{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+/* CEL KREDYTU */
+.cele{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:54px;perspective:1400px}
+.cel{position:relative;overflow:hidden;font:inherit;color:#fff;text-align:left;cursor:pointer;border:0;border-radius:30px;padding:22px 26px 28px;background:linear-gradient(160deg,rgba(159,232,212,.17),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px rgba(159,232,212,.24);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:box-shadow .4s,transform .3s}
+.cel:before{content:"";position:absolute;width:340px;height:340px;left:var(--gx,50%);top:var(--gy,30%);margin:-170px;border-radius:50%;background:radial-gradient(circle,rgba(159,232,212,.4),transparent 65%);opacity:0;transition:opacity .4s}
+.cel:hover:before,.cel[aria-pressed=true]:before{opacity:1}
+.cel:hover,.cel[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--m),0 30px 60px rgba(0,0,0,.3)}
+.cel>*{position:relative}
+.cel b{display:block;font:600 25px/1.15 Clash,Inter,sans-serif;letter-spacing:-.01em}
+.cel>span:last-child{display:block;font-size:16px;line-height:1.4;color:rgba(255,255,255,.72);margin-top:7px}
+.i3{display:block;position:relative;width:210px;height:210px;margin:0 auto 8px}
+.i3 img{position:absolute;inset:22%;width:56%;height:56%;object-fit:contain}
+.i3 canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 22px 20px rgba(0,0,0,.35))}
+.jest3d img{display:none}
+
+/* NATALIA */
+.nat{display:grid;grid-template-columns:.92fr 1.08fr;gap:84px;align-items:center}
+.port{position:relative;perspective:1200px}
+.port>div{position:relative;border-radius:36px;overflow:hidden;box-shadow:0 50px 90px -30px rgba(6,40,30,.55);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s}
+.port img.f{width:100%;scale:1.1;translate:0 calc(var(--py,0)*22px)}
+.port .podpis{position:absolute;left:7%;bottom:6%;width:62%;filter:drop-shadow(0 3px 10px rgba(0,0,0,.5))}
+.ruch .podpis{clip-path:inset(-10% 100% -10% 0)}
+.ruch .in .podpis{clip-path:inset(-10% 0 -10% 0);transition:clip-path 2s cubic-bezier(.5,0,.3,1) .6s}
+.rola{font-weight:600;font-size:19px;line-height:1.45;color:#1f7a68;margin:22px 0 18px}
+.nat p+p{margin-top:12px}
+.nat ul{list-style:none;margin:28px 0 36px;padding:0;border-top:1px solid #cfe0da}
+.nat li{padding:15px 0;border-bottom:1px solid #cfe0da;font-weight:600;display:flex;gap:16px;align-items:center;line-height:1.35}
+.nat li:before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#2f8f77}
+
+/* FILMY */
+.filmy{display:grid;grid-template-columns:1.12fr 1fr;gap:70px;align-items:center}
+.cytat{font:600 clamp(24px,2.5vw,36px)/1.25 Clash,Inter,sans-serif;letter-spacing:-.01em;color:var(--m);margin:30px 0 20px}
+.telefony{display:flex;gap:30px;justify-content:center;perspective:1500px}
+.telefony>div{flex:1;max-width:270px}
+.tel3{transform:rotateY(14deg) rotateX(4deg);transition:transform .7s var(--e)}
+.telefony>div+div .tel3{transform:rotateY(-14deg) rotateX(4deg) translateY(44px)}
+.tel3:hover,.tel3.gra,.telefony>div+div .tel3:hover,.telefony>div+div .tel3.gra{transform:none}
+.film{position:relative;border-radius:38px;overflow:hidden;background:#000;box-shadow:0 0 0 7px #10241c,0 0 0 8px rgba(159,232,212,.5),0 50px 80px rgba(0,0,0,.5)}
+.film video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.graj{position:absolute;inset:0;width:100%;border:0;cursor:pointer;background:linear-gradient(transparent 60%,rgba(0,0,0,.5))}
+.graj:before{content:"";position:absolute;left:50%;bottom:26px;width:68px;height:68px;margin-left:-34px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+.graj:after{content:"";position:absolute;left:50%;bottom:48px;margin-left:-6px;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.gra .graj{display:none}
+.fopis{margin-top:26px;font-weight:600;line-height:1.35}
+.telefony>div+div .fopis{margin-top:70px}
+.fopis small{display:block;font-size:15px;font-weight:400;opacity:.7;margin-top:3px}
+
+/* BIURO */
+.biuro{padding:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--g);color:#fff}
+.biuro .f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;scale:var(--zoom,1.05);transform-origin:36% 50%}
+.biuro:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 38%,rgba(6,26,20,.7) 82%),linear-gradient(0deg,rgba(6,26,20,.5),transparent 30%)}
+.biuro .w{position:relative;z-index:2;width:100%}
+.wizyt{margin-left:auto;width:min(500px,100%);padding:42px;border-radius:34px;background:linear-gradient(150deg,rgba(15,66,52,.8),rgba(6,26,20,.8));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(159,232,212,.3),0 40px 80px rgba(0,0,0,.4)}
+.wizyt h2{font-size:clamp(32px,3.2vw,46px)}
+address{font-style:normal;font-weight:600;font-size:21px;line-height:1.45;margin:26px 0 20px;padding:20px 0;border-block:1px solid rgba(159,232,212,.25)}
+address b{display:block;color:var(--m);font-weight:600}
+address span{display:block;font-size:16px;font-weight:400;color:rgba(255,255,255,.8);margin-top:8px}
+.wizyt p{color:rgba(255,255,255,.82)}
+.wizyt .akcje{gap:12px}.wizyt .btn{padding:17px 24px;font-size:16px}
+
+/* FORMULARZ */
+.panel{position:relative;overflow:hidden;border-radius:44px;padding:76px 70px;color:#fff;background:radial-gradient(ellipse at 10% 0%,#1f6350 0%,#0b2e23 55%,#061a14 100%);display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.panel:before{content:"";position:absolute;width:760px;height:760px;left:-260px;bottom:-460px;border-radius:50%;background:radial-gradient(circle,rgba(159,232,212,.25),transparent 65%)}
+.panel>*{position:relative}
+.panel h2{font-size:clamp(34px,3.9vw,56px)}
+.panel p{margin-top:18px}
+.numer{color:#fff!important;font:600 clamp(32px,3.2vw,44px)/1.1 Clash,Inter,sans-serif;text-decoration:none;white-space:nowrap}
+.form{background:#fff;color:var(--t);border-radius:32px;padding:34px;min-height:480px;display:flex;flex-direction:column;box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.form p{margin-top:14px}
+.form [hidden]{display:none}
+.form h3{font-size:clamp(25px,2.2vw,31px);line-height:1.15;margin:0 0 24px;outline:0;color:var(--c)}
+.postep{display:flex;align-items:center;gap:16px;font-weight:600;font-size:15px;color:var(--t2);margin-bottom:28px;white-space:nowrap}
+.postep i{flex:1;height:6px;border-radius:9px;background:#e2eeea;overflow:hidden}
+.postep b{display:block;height:100%;width:25%;border-radius:9px;background:linear-gradient(90deg,#1f7a68,#5fcdb2);transition:width .6s var(--e)}
+.krok.wejdz{animation:zpr .45s var(--e)}.krok.wroc{animation:zle .45s var(--e)}
+@keyframes zpr{from{opacity:0;transform:translateX(50px)}}@keyframes zle{from{opacity:0;transform:translateX(-50px)}}
+.wyb{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wyb button{font:600 17px/1.3 Inter,sans-serif;color:var(--c);text-align:left;min-height:86px;padding:18px 20px;border:0;border-radius:20px;background:#f0f6f3;cursor:pointer;transition:background-color .3s,translate .3s var(--e),box-shadow .3s}
+.wyb button:hover{background:#fff;translate:0 -3px;box-shadow:inset 0 0 0 2px #2f8f77,0 16px 30px rgba(9,77,71,.14)}
+.wyb button[aria-pressed=true]{background:#dff7ef;box-shadow:inset 0 0 0 2px #2f8f77}
+.form .skrot{margin:-12px 0 20px;color:var(--t2);font-size:15px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.et{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+.form input[type=text],.form input[type=tel]{width:100%;font:inherit;padding:15px 16px;border:1.5px solid #9db5ac;border-radius:16px;background:#fff;color:var(--t)}
+.form input:focus{outline:0;border-color:var(--z);box-shadow:0 0 0 4px rgba(159,232,212,.6)}
+.zg{display:flex;gap:12px;font-size:14px;line-height:1.5;margin:20px 0}
+.zg input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--z)}
+.form .btn{width:100%}
+.form a{color:var(--z)}
+.blad{color:#b3261e;font-weight:600}.blad:empty{display:none}
+.ile24{text-align:center;font-weight:600;color:var(--z)}
+.drobne{font-size:13px;line-height:1.5;color:var(--t2)}
+.wstecz{align-self:flex-start;margin-top:auto;padding:20px 0 0;font:600 15px Inter,sans-serif;color:var(--z);background:none;border:0;cursor:pointer}
+
+/* PYTANIA */
+.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:start}
+.faq h2{position:sticky;top:120px}
+details{border-top:1px solid #cfe0da}
+details:last-of-type{border-bottom:1px solid #cfe0da}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;font:600 clamp(19px,1.7vw,23px)/1.25 Clash,Inter,sans-serif;padding:26px 0;color:var(--c)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#dff1ea;font:400 25px/1 Inter,sans-serif;transition:rotate .4s var(--e),background-color .3s}
+details[open] summary:after{rotate:45deg;background:var(--m)}
+details p{padding:0 60px 28px 0;color:var(--t2)}
+footer{background:var(--g);color:rgba(255,255,255,.66);font-size:14px;padding:60px 0 110px}
+footer img{height:46px;margin-bottom:22px}
+footer a{color:var(--m)}
+
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:470px;padding:20px 22px;border-radius:24px;z-index:20;font-size:14px;line-height:1.5;color:#fff;background:rgba(6,26,20,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(159,232,212,.25),0 20px 50px rgba(0,0,0,.35)}
+.cookie a{color:var(--m)}
+.cookie div{display:flex;gap:10px;margin-top:14px}
+.cookie button{flex:1;font:600 14px Inter,sans-serif;padding:12px;border-radius:99px;border:0;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(159,232,212,.4);color:#fff;cursor:pointer}
+.mob{display:none}
+.kursor{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #7fd9c1;pointer-events:none;z-index:30;transition:width .3s,height .3s,margin .3s,background-color .3s}
+.kursor.nad{width:64px;height:64px;margin:-32px;background:rgba(159,232,212,.25)}
+
+/* wejścia: nagłówek spod maski, treść po kolei, za każdym razem */
+.mk{display:block;overflow:hidden;padding:.06em 0 .16em;margin:-.06em 0 -.16em}
+.mk>span{display:block}
+.ruch .mk>span{translate:0 118%;rotate:2deg;transform-origin:0 100%;transition:translate 1.1s var(--e),rotate 1.1s var(--e)}
+.ruch .in .mk>span,.ruch .in.mk>span{translate:none;rotate:none}
+.ruch .rv{opacity:0;translate:0 54px;transition:opacity .9s var(--e) var(--d,0s),translate 1.1s var(--e) var(--d,0s)}
+.ruch .rv.gora{translate:0 -54px}
+.ruch .rv.in{opacity:1;translate:none}
+.ruch .cel.rv{transition:opacity .9s var(--e) var(--d,0s),translate 1.1s var(--e) var(--d,0s),box-shadow .4s,transform .3s}
+
+@media(max-width:1100px){.cele{grid-template-columns:1fr 1fr}.nat{gap:44px}.filmy{grid-template-columns:1fr}}
+@media(max-width:860px){
+  body{font-size:16.5px}
+  .w{padding:0 20px}
+  section{padding:84px 0}
+  .top .w{height:66px;padding:0 20px}.top img{height:34px}.top .btn{padding:10px 16px;font-size:14px}
+  /* na telefonie nic nie jest przypięte: lot gra sam */
+  .lot{height:auto}
+  .kadr{position:relative;height:max(100svh,860px)}
+  .kadr:after{background:linear-gradient(180deg,rgba(6,26,20,.88) 0%,rgba(6,26,20,.8) 45%,transparent 60%,transparent 76%,rgba(6,26,20,.94) 90%)}
+  .faza{left:20px;right:20px;width:auto;top:88px;transform:none}
+  .faza.f2{top:auto;bottom:22px;width:auto;text-align:center}
+  .faza.f2 h2{font-size:29px}.faza.f2 p.o{font-size:16px;margin:6px auto 0;max-width:none}.faza.f2 .akcje{display:none}
+  .gdzie{margin-bottom:12px;font-size:15px}
+  h1{font-size:clamp(36px,10.6vw,52px)}
+  .faza .gratis{margin-top:16px;font-size:15px}.akcje{margin-top:18px;gap:10px}
+  .faza .akcje .btn{padding:16px 20px;flex:1}
+  .przewin,.postep3{display:none}
+  .zapas{height:43%;right:50%;translate:50% 0}
+  .manifest{padding:90px 0 70px}
+  .fakty{grid-template-columns:1fr;margin-top:56px}
+  .fakty>div,.fakty>div+div{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:center;padding:20px 0;border-left:0;border-bottom:1px solid rgba(159,232,212,.2)}
+  .fakty b{font-size:42px}.fakty span{margin:0;font-size:15px;line-height:1.4}
+  .tasma span{font-size:20px;padding:0 22px;gap:44px}
+  .trasa,.nat,.panel,.faq{grid-template-columns:1fr;gap:36px}
+  .mapa{margin:-20px -20px 0;aspect-ratio:1.55}
+  .ety{font-size:13px;padding:7px 11px}
+  .karuzela{height:auto;padding:84px 0}
+  .przyp{position:static;height:auto;display:block;padding:0;perspective:none;overflow:visible}
+  .licznik{display:none}
+  .tor{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:34px 20px 30px;scrollbar-width:none;transform:none!important}
+  .kk{width:84vw;max-width:400px;height:auto;grid-template-columns:1fr;scroll-snap-align:center;transform:none!important;border-radius:28px;box-shadow:0 20px 40px -14px rgba(6,40,30,.5),inset 0 0 0 1px rgba(159,232,212,.22)}
+  .kt{padding:28px 26px 6px}.kt .nr{font-size:58px;margin-bottom:22px}.kw{padding:18px 26px 32px}
+  .ekran{transform:none;min-height:236px;padding:20px}
+  .kdol .btn{width:100%}
+  .cele{gap:12px;margin-top:36px}.cel{padding:10px 16px 20px;border-radius:24px}.i3{width:130px;height:130px}.cel b{font-size:19px}.cel>span:last-child{font-size:14.5px}
+  .telefony{gap:16px}.tel3,.telefony>div+div .tel3{transform:none}.telefony>div+div .fopis{margin-top:22px}.film{border-radius:26px;box-shadow:0 0 0 4px #10241c,0 0 0 5px rgba(159,232,212,.5)}.fopis{font-size:15.5px;margin-top:22px}
+  .biuro{display:block;min-height:0}
+  .biuro .f{position:relative;height:330px;inset:auto;object-position:24% 50%}
+  .biuro:after{background:linear-gradient(180deg,transparent 180px,var(--g) 335px)}
+  .biuro .w{margin-top:-60px;padding-bottom:60px}.wizyt{width:100%;padding:30px 24px}.wizyt .btn{width:100%}
+  address{font-size:19px}
+  #rozmowa .w{padding:0 10px}.panel{padding:44px 14px 14px;border-radius:32px}.panel>div{padding:0 12px}
+  .form{padding:26px 20px;border-radius:24px;min-height:450px}.wyb button{padding:15px;font-size:16px;min-height:78px}
+  .faq h2{position:static}details p{padding-right:10px}
+  .cta .btn{width:100%}
+  .mob{display:grid;grid-template-columns:1fr 1.3fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;transition:translate .5s var(--e)}
+  .mob .btn{padding:16px 8px;font-size:16px}
+  .mob .szklo{background:rgba(6,26,20,.82)}
+  .mob[hidden]{display:grid;translate:0 160%;visibility:hidden}
+}
+@media(max-width:480px){.r2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}.lot{height:100svh}}
+</style>
+</head>
+<body>
+<div class="top" id="top"><div class="w"><img src="img/logo-biale.svg" alt="Biuro RM Nieruchomości"><a class="btn szklo" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>668 169 986</a></div></div>
+
+<header class="lot" id="lot"><div class="kadr">
+  <canvas id="lot3d" aria-hidden="true"></canvas>
+  <img class="zapas" src="img/natalia.webp" alt="" loading="lazy">
+  <div class="faza f1 on">
+    <p class="gdzie">Elbląg i okolice</p>
+    <h1><span class="s" style="--i:0"><span>Kredyt</span></span> <span class="s" style="--i:1"><span>hipoteczny</span></span> <span class="s" style="--i:2"><span><em>bez</em></span></span> <span class="s" style="--i:3"><span><em>chodzenia</em></span></span> <span class="s" style="--i:4"><span><em>po&nbsp;bankach</em></span></span> </h1>
+    <span class="gratis">Bezpłatnie: eksperta wynagradza bank</span>
+    <div class="akcje"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>Zadzwoń od razu</a><a class="btn szklo" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+  <div class="faza f2">
+    <h2>Natalia <em>Wesołowska</em></h2>
+    <p class="o">Ekspert Finansowy. Zastaniesz ją na miejscu w naszym biurze.</p>
+    <div class="akcje"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+  </div>
+  <div class="przewin" id="przewin">Przewiń</div>
+  <div class="postep3" id="postep3"></div>
+</div></header>
+
+<section class="manifest"><div class="w">
+  <p class="duzy" id="manifest"><span class="sl">Przychodzisz</span> <span class="sl">do</span> <span class="sl">jednego</span> <span class="sl">biurka.</span> <span class="sl">Natalia</span> <span class="sl">szacuje</span> <span class="sl">Twoją</span> <span class="sl">zdolność,</span> <span class="sl">porównuje</span> <span class="sl">oferty</span> <span class="sl">wielu</span> <span class="sl">banków</span> <span class="sl">i</span> <span class="sl">prowadzi</span> <span class="sl">Cię</span> <span class="sl">aż</span> <span class="sl">do</span> <span class="sl">wypłaty</span> <span class="sl">kredytu.</span></p>
+  <div class="fakty">
+    <div class="rv"><b><i data-licz="20">20</i>+ lat</b><span>Natalia pracuje w bankowości i finansach</span></div>
+    <div class="rv" style="--d:.1s"><b>0 zł</b><span>za pomoc przy kredycie: eksperta wynagradza bank</span></div>
+    <div class="rv" style="--d:.2s"><b><i data-licz="5.0">5,0</i></b><span>średnia z <i data-licz="67">67</i> opinii o naszym biurze w Google</span></div>
+  </div>
+</div></section>
+<div class="tasma" aria-hidden="true"><div><span>Mieszkanie</span><span>Dom</span><span>Budowa</span><span>Działka</span><span>Refinansowanie</span><span>Firma</span><span>Mieszkanie</span><span>Dom</span><span>Budowa</span><span>Działka</span><span>Refinansowanie</span><span>Firma</span></div></div>
+
+<section class="noc" data-sek><i class="linia"></i><div class="w">
+  <h2 class="mk"><span>Ile banków, <em>tyle razy opowiadasz to samo</em></span></h2>
+  <p class="pod rv">Wybierz, w ilu bankach chcesz porównać kredyt, i zobacz obie drogi do kluczy.</p>
+  <div class="trasa">
+    <div class="mapa rv" id="mapa"><canvas id="mapa3d" role="img" aria-label="Droga z domu do kluczy: przez kilka banków albo przez jedno biurko w Biurze RM"></canvas><svg id="mapasvg" viewBox="0 0 640 440" role="img" aria-label="Droga z domu do kluczy: przez kilka banków albo przez jedno biurko w Biurze RM">
+        <path class="droga" id="droga"/>
+        <g id="nitki" class="nitki"></g>
+        <g id="banki"></g>
+        <g class="biurko" id="biurko"><circle cx="320" cy="300" r="50" fill="#FCED2F" stroke="#020102" stroke-width="4"/><text x="320" y="307">RM</text></g>
+        <image href="img/house_with_garden.webp" x="14" y="318" width="84" height="84"/><text x="56" y="426">Dom</text>
+        <image href="img/key.webp" x="544" y="318" width="80" height="80"/><text x="584" y="426">Klucze</text>
+        <circle id="pieszy" r="12" fill="#135D54" stroke="#fff" stroke-width="4"/>
+      </svg><span class="ety" data-e="dom">Dom</span><span class="ety" data-e="biuro">Biuro RM</span><span class="ety" data-e="klucze">Klucze</span></div>
+    <div class="rv">
+      <div class="tryb" id="tryb"><button type="button" data-t="sam" aria-pressed="true">Na własną rękę</button><button type="button" data-t="rm" aria-pressed="false">Z ekspertem w RM</button></div>
+      <fieldset class="ile" id="ile"><legend>Liczba banków</legend><div></div></fieldset>
+      <ul class="wynik" id="wynik" aria-live="polite"></ul>
+      <div class="cta" style="margin-top:32px"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="karuzela jasny" id="karuzela"><div class="przyp">
+  <div class="w kglowa"><h2 class="mk"><span>Od pierwszej rozmowy <em>do kluczy</em></span></h2><div class="licznik" aria-hidden="true"><b id="knr">1</b> / 4</div></div>
+  <div class="tor" id="tor">
+      <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">1</div><h3>Szacujemy<small>zdolność kredytową od ręki</small></h3><p>Znasz swój budżet, zanim pojedziesz oglądać mieszkania.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Zdolność kredytowa</div><svg class="luk" viewBox="0 0 200 128"><defs><linearGradient id="gr"><stop stop-color="#1f7a68"/><stop offset="1" stop-color="#9FE8D4"/></linearGradient></defs><path class="a" d="M20 112a80 80 0 0 1 160 0"/><path class="b" d="M20 112a80 80 0 0 1 160 0"/><text x="100" y="106">Twój budżet</text></svg></div></div></article>
+      <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">2</div><h3>Porównujemy<small>oferty wielu banków i koszty</small></h3><p>Marża, prowizja i koszty dodatkowe leżą obok siebie. Ty wybierasz.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Marża · prowizja · koszty</div><div class="of"><span>Bank A</span><s style="width:80%;--n:1"></s><s style="width:55%;--n:2"></s><s style="width:70%;--n:3"></s></div><div class="of tak"><span>Bank B</span><s style="width:50%;--n:1"></s><s style="width:35%;--n:2"></s><s style="width:45%;--n:3"></s></div><div class="of"><span>Bank C</span><s style="width:65%;--n:1"></s><s style="width:80%;--n:2"></s><s style="width:60%;--n:3"></s></div></div></div></article>
+      <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">3</div><h3>Kompletujemy<small>i przekazujemy wniosek do banku</small></h3><p>Mówimy, jakie dokumenty przynieść i czego jeszcze brakuje.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Twoja teczka</div><ul class="lista"><li style="--n:1">Dochody</li><li style="--n:2">Dokumenty mieszkania</li><li style="--n:3">Wniosek kredytowy</li></ul></div></div></article>
+      <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">4</div><h3>Prowadzimy<small>do wypłaty i do kluczy</small></h3><p>Umowę z bankiem czytamy razem z Tobą, zanim ją podpiszesz.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Droga do kluczy</div><ul class="lista"><li style="--n:1">Decyzja banku</li><li style="--n:2">Umowa</li><li style="--n:3">Wypłata</li><li style="--n:4">Klucze</li></ul></div></div></article>
+  </div>
+  <div class="w kdol" style="width:100%"><p class="uw">Szacunek zdolności nie jest decyzją kredytową. Decyzję podejmuje bank.</p><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+</div></section>
+
+<section class="noc" data-sek><i class="linia"></i><div class="w">
+  <h2 class="mk"><span>Na co <em>potrzebujesz kredytu?</em></span></h2>
+  <p class="pod rv">Kliknij kartę. Zadamy Ci jeszcze dwa krótkie pytania i oddzwonimy.</p>
+  <div class="cele" id="cele">
+      <button type="button" class="cel rv" data-karta data-c="mieszkanie" aria-pressed="false" style="--d:0.00s"><span class="i3" data-ikona="klucz"><img src="img/key.webp" alt=""></span><b>Mieszkanie</b><span>pierwsze albo większe</span></button>
+      <button type="button" class="cel rv" data-karta data-c="dom" aria-pressed="false" style="--d:0.08s"><span class="i3" data-ikona="dom"><img src="img/house_with_garden.webp" alt=""></span><b>Dom</b><span>zakup, budowa, działka</span></button>
+      <button type="button" class="cel rv" data-karta data-c="refinansowanie" aria-pressed="false" style="--d:0.16s"><span class="i3" data-ikona="waga"><img src="img/balance_scale.webp" alt=""></span><b>Refinansowanie</b><span>kredyt, który już spłacasz</span></button>
+      <button type="button" class="cel rv" data-karta data-c="firma" aria-pressed="false" style="--d:0.24s"><span class="i3" data-ikona="bank"><img src="img/bank.webp" alt=""></span><b>Firma</b><span>kredyt firmowy</span></button>
+  </div>
+  <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+</div></section>
+
+<section class="jasny" data-sek><div class="w nat">
+  <div class="port rv" data-tilt="6"><div><img class="f" src="img/natalia-biuro.webp" alt="Natalia Wesołowska, Ekspert Finansowy" loading="lazy" width="1000" height="1195" data-py><img class="podpis" src="img/podpis-natalia.png" alt=""></div></div>
+  <div>
+    <h2 class="mk"><span>Z Natalią <em>porozmawiasz o kredycie</em></span></h2>
+    <p class="rola rv">Natalia Wesołowska, Ekspert Finansowy. Zastaniesz ją na miejscu w naszym biurze.</p>
+    <p class="rv">Ponad 20 lat w bankowości i finansach, od 2012 roku w pośrednictwie kredytowym. Zna kredyt od strony banku i od strony klienta.</p>
+    <p class="rv">Szacuje zdolność, porównuje oferty wielu banków i przedstawia Ci te, które pasują do Twojej sytuacji. Ty decydujesz. Pomaga też, gdy bank odmówił.</p>
+    <ul class="rv"><li>kredyt na mieszkanie, dom, działkę i budowę</li><li>szacowanie zdolności, zanim zaczniesz szukać</li><li>dokumenty i wniosek kredytowy</li><li>refinansowanie</li></ul>
+    <div class="rv"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+  </div>
+</div></section>
+
+<section class="noc" data-sek><i class="linia"></i><div class="w filmy">
+  <div>
+    <h2 class="mk"><span>Najpierw <em>posłuchaj Natalii</em></span></h2>
+    <p class="cytat rv">„Najbardziej lubię moment, kiedy dzwonię do klienta i mówię: mamy to! Kredyt przyznany!”</p>
+    <p class="rv">Dwa krótkie filmy: kim jest i jak pracuje.</p>
+    <div class="cta rv" style="margin:32px 0 26px"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+    <p class="uw rv">Głos zadający pytania i muzyka w filmach zostały wygenerowane z użyciem AI.</p>
+  </div>
+  <div class="telefony">
+    <div class="rv"><div class="tel3"><div class="film"><video src="wideo/poznaj.mp4" poster="wideo/poznaj.webp" preload="none" playsinline></video><button class="graj" aria-label="Odtwórz film: Poznaj Natalię"></button></div></div><p class="fopis">Poznaj Natalię<small>77 sekund</small></p></div>
+    <div class="rv" style="--d:.12s"><div class="tel3"><div class="film"><video src="wideo/droga.mp4" poster="wideo/droga.webp" preload="none" playsinline></video><button class="graj" aria-label="Odtwórz film: Od kawy do wypłaty kredytu"></button></div></div><p class="fopis">Od kawy do wypłaty kredytu<small>71 sekund</small></p></div>
+  </div>
+</div></section>
+
+<section class="biuro" id="biuro" data-sek><img class="f" src="img/biuro-szerokie.webp" alt="Biuro RM Nieruchomości przy ul. Szarych Szeregów 2C w Elblągu" loading="lazy" width="2048" height="890"><div class="w"><div class="wizyt rv">
+  <h2 class="mk"><span>Zapraszamy do biura <em>na kawę</em></span></h2>
+  <address><b>Biuro RM Nieruchomości</b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro<span>Od poniedziałku do piątku, od&nbsp;8:00&nbsp;do&nbsp;17:00</span></address>
+  <p>Masz upatrzone mieszkanie? Weź ze sobą ogłoszenie. Natalia oszacuje, ile bank może Ci na nie pożyczyć, a my sprawdzimy, ile ludzie naprawdę płacą za podobne u notariusza.</p>
+  <div class="akcje"><a class="btn" href="#rozmowa">Umów się na kawę</a><a class="btn szklo" href="https://www.google.com/maps/search/?api=1&amp;query=Szarych%20Szereg%C3%B3w%202C%2C%2082-300%20Elbl%C4%85g" target="_blank" rel="noopener">Prowadź do biura</a></div>
+</div></div></section>
+
+<section id="rozmowa" data-sek><div class="w"><div class="panel noc rv">
+  <div>
+    <h2 class="mk"><span>Trzy pytania <em>i oddzwaniamy</em></span></h2>
+    <p>Odpowiedz i zostaw numer. <b>Oddzwonimy w ciągu 24 godzin.</b> Rozmowa do niczego nie zobowiązuje.</p>
+    <p><span class="gratis">Bezpłatnie: eksperta wynagradza bank</span></p>
+    <p style="margin-top:34px">Wolisz od razu porozmawiać?<br><a class="numer" href="tel:+48668169986">668 169 986</a></p>
+    <p>Albo przyjdź na kawę:<br><b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro</b></p>
+  </div>
+  <form class="form" id="form" novalidate>
+      <div class="postep"><span id="ktory">Pytanie 1 z 3</span><i><b id="pasek"></b></i></div>
+      <div id="pytanie" class="krok"><h3 id="tresc" tabindex="-1">Na co potrzebujesz kredytu?</h3><div class="wyb" id="opcje"></div></div>
+      <div id="dane" class="krok" hidden>
+        <h3 tabindex="-1">Na jaki numer oddzwonić?</h3>
+        <p class="skrot" id="skrot"></p>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="www">Nie wypełniaj</label><input id="www" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="r2"><div><label class="et" for="imie">Imię</label><input id="imie" type="text" autocomplete="given-name" maxlength="60"></div><div><label class="et" for="telefon">Telefon</label><input id="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
+        <label class="zg"><input type="checkbox" id="zgoda"><span>Zgadzam się, żeby Biuro RM Nieruchomości i współpracujący z nim Ekspert Finansowy zadzwonili do mnie w sprawie kredytu.</span></label>
+        <button class="btn" type="submit">Umów rozmowę</button>
+        <p class="blad" id="blad" role="alert"></p>
+        <p class="ile24">Oddzwonimy w ciągu 24 godzin.</p>
+        <p class="drobne">Administratorem danych jest Biuro RMNieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer przekażemy Ekspertowi Finansowemu, który zajmie się Twoim zgłoszeniem. Zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
+      </div>
+      <button type="button" class="wstecz" id="wstecz" hidden>← Wróć do poprzedniego pytania</button>
+    </form>
+</div></div></section>
+
+<section class="jasny" data-sek style="padding-top:30px"><div class="w faq">
+  <h2 class="mk"><span>Zanim zadzwonisz</span></h2>
+  <div>
+      <details class="rv"><summary>Ile kosztuje Wasza pomoc?</summary><p>Dla Ciebie jest bezpłatna: eksperta wynagradza bank, w którym uruchomisz kredyt. Nie pobieramy od Ciebie opłat za pośrednictwo kredytowe.</p></details>
+      <details class="rv"><summary>Czy muszę brać kredyt w banku, w którym mam konto?</summary><p>Nie. Przedstawimy Ci oferty wielu banków, a Ty zdecydujesz, która najbardziej Ci pasuje.</p></details>
+      <details class="rv"><summary>Jak długo to trwa?</summary><p>Od pierwszego spotkania do wypłaty środków mija zazwyczaj od 4 do 8 tygodni. Dużo zależy od dokumentów nieruchomości, dlatego pomagamy je skompletować od pierwszego dnia.</p></details>
+      <details class="rv"><summary>Nie mam jeszcze wybranego mieszkania. Czy to za wcześnie?</summary><p>To dobry moment. Gdy znasz swoją szacunkową zdolność, oglądasz tylko te mieszkania, które mieszczą się w budżecie.</p></details>
+      <details class="rv"><summary>Czy mieszkanie muszę kupić przez Wasze biuro?</summary><p>Nie. Możesz przyjść z ogłoszeniem z dowolnego miejsca.</p></details>
+      <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><img src="img/logo-biale.svg" alt="Biuro RM Nieruchomości" loading="lazy"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
+<div class="mob" id="mob" hidden><a class="btn szklo" href="tel:+48668169986">Zadzwoń</a><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+<div class="cookie" id="cookie" hidden>Używamy plików cookie Meta, żeby mierzyć, czy nasze reklamy działają. Możesz się nie zgodzić, strona zadziała tak samo. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a><div><button type="button" id="ck-tak">Zgadzam się</button><button type="button" id="ck-nie">Tylko niezbędne</button></div></div>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)},A=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var spokoj=matchMedia('(prefers-reduced-motion:reduce)').matches,IO='IntersectionObserver' in window;
+  var duzy=matchMedia('(min-width:861px)').matches,mysz=matchMedia('(hover:hover) and (pointer:fine)').matches,D3=null,M3=null;
+  var kl=function(x){return Math.max(0,Math.min(1,x))};
+  if(IO){
+    if(!spokoj){
+      document.documentElement.classList.add('ruch');
+      var o=new IntersectionObserver(function(w){w.forEach(function(e){var c=e.target.classList;c.toggle('in',e.isIntersecting);if(!e.isIntersecting)c.toggle('gora',e.boundingClientRect.top<0)})});
+      A('.rv,.mk,[data-sek]').forEach(function(e){o.observe(e)});
+      var LICZ=A('[data-licz]'),nr=0,pisz=function(e,x){e.textContent=e.dataset.licz.indexOf('.')>0?x.toFixed(1).replace('.',','):Math.round(x)};
+      new IntersectionObserver(function(w){
+        var moj=++nr,start=0;if(!w[w.length-1].isIntersecting)return;
+        requestAnimationFrame(function k(t){if(moj!==nr)return;start=start||t;var p=Math.min(1,(t-start)/1500),v=1-Math.pow(1-p,3);LICZ.forEach(function(e){pisz(e,e.dataset.licz*v)});if(p<1)requestAnimationFrame(k)});
+      },{threshold:.2}).observe($('.fakty'));
+    }
+    var widac=new Set(),m=$('#mob'),p=new IntersectionObserver(function(w){w.forEach(function(e){widac[e.isIntersecting?'add':'delete'](e.target)});m.hidden=widac.size>0});
+    p.observe($('.f1 .akcje'));p.observe($('#form'));
+  }
+
+  // PRZEWIJANIE: lot, zapalany tekst, karuzela 3D, zdjęcia
+  var lot=$('#lot'),f1=$('.f1'),f2=$('.f2'),SL=A('#manifest .sl'),kar=$('#karuzela'),tor=$('#tor'),KK=A('.kk'),lp=0,czeka=false;
+  function fazy(x){f1.classList.toggle('on',duzy?x<.42:true);f2.classList.toggle('on',x>.86)}
+  function przewin(){
+    czeka=false;var h=innerHeight,r;
+    $('#top').classList.toggle('tlo',scrollY>h*(duzy&&!spokoj?3.2:.75));
+    if(duzy&&!spokoj){
+      r=lot.getBoundingClientRect();lp=kl(-r.top/(r.height-h));fazy(lp);if(D3)D3.postep(kl(lp*1.12));
+      $('#postep3').style.transform='scaleX('+lp+')';$('#przewin').style.opacity=lp<.04?1:0;
+      r=kar.getBoundingClientRect();
+      if(r.top<h&&r.bottom>0){var q=kl(-r.top/(r.height-h)),dr=tor.scrollWidth-innerWidth;tor.style.transform='translateX('+(-q*dr)+'px)';$('#knr').textContent=Math.min(4,1+Math.round(q*3));
+        KK.forEach(function(k){var b=k.offsetLeft+k.offsetWidth/2-q*dr,d=(b-innerWidth/2)/innerWidth;d=Math.max(-1.2,Math.min(1.2,d));k.style.transform='rotateY('+(-d*34)+'deg) translateZ('+(-Math.abs(d)*230)+'px)';k.classList.toggle('gra',Math.abs(d)<.5&&r.top<h*.5)})}
+    }
+    if(!spokoj){r=$('#manifest').getBoundingClientRect();var n=kl((h*.82-r.top)/(r.height+h*.3))*SL.length*1.05;SL.forEach(function(s,i){s.classList.toggle('on',i<n)});
+      A('[data-py]').forEach(function(e){var b=e.parentNode.getBoundingClientRect();e.style.setProperty('--py',((b.top+b.height/2-h/2)/h).toFixed(3))});
+      r=$('#biuro').getBoundingClientRect();$('#biuro').style.setProperty('--zoom',(1.12-.12*kl((h-r.top)/(h+r.height))).toFixed(3))}
+  }
+  addEventListener('scroll',function(){if(!czeka){czeka=true;requestAnimationFrame(przewin)}},{passive:true});addEventListener('resize',przewin);przewin();
+  if(!duzy||spokoj){if(IO&&!spokoj){var kg=new IntersectionObserver(function(w){w.forEach(function(e){e.target.classList.toggle('gra',e.intersectionRatio>.45)})},{threshold:[0,.45,.6]});KK.forEach(function(k){kg.observe(k)})}else KK.forEach(function(k){k.classList.add('gra')})}
+
+  // SCENA 3D: wczytuje się po pierwszym obrazie strony; bez WebGL zostaje zdjęcie Natalii i prosty rysunek
+  function bez(){document.documentElement.classList.add('bez3d')}
+  function petla(el,f){var v=false;new IntersectionObserver(function(w){var x=w[w.length-1].isIntersecting;if(x&&!v){v=true;requestAnimationFrame(k)}v=x},{rootMargin:'60px'}).observe(el);function k(t){if(!v)return;f(t/1000);requestAnimationFrame(k)}}
+  function scena(){
+    try{
+      D3=RM3D.hero($('#lot3d'));
+      if(spokoj){fazy(1);D3.postep(1,true);setTimeout(function(){D3.rys(0);$('#lot3d').classList.add('jest')},400)}
+      else{
+        D3.postep(duzy?kl(lp*1.12):0,true);var od=0,ost=0;
+        petla($('.kadr'),function(t){
+          if(!duzy){if(t-ost>1)od=t;ost=t;var x=kl((t-od-.5)/6.5);x=x*x*(3-2*x);D3.postep(x);fazy(x)} // telefon: lot gra sam przy każdym wejściu
+          D3.rys(t)});
+        requestAnimationFrame(function(){$('#lot3d').classList.add('jest')});
+      }
+    }catch(e){console.warn('3d',e.message);return bez()}
+    var gotowe=false,z=new IntersectionObserver(function(w){if(gotowe||!w.some(function(e){return e.isIntersecting}))return;gotowe=true;z.disconnect();
+      try{var P={};A('.ety').forEach(function(e){P[e.dataset.e]=e});M3=RM3D.mapa($('#mapa3d'),P);$('#mapa').classList.add('jest');M3.rozmiar();M3.ustaw(ile,tryb);if(spokoj){var st=function(){M3.rys(1,true)};st();M3.st=st}else petla($('#mapa'),function(t){M3.rys(t)});RM3D.ikony()}catch(e){console.warn('3d',e.message)}
+    },{rootMargin:'700px'});z.observe($('#mapa'));z.observe($('#cele'));
+  }
+  function wczytaj(){var s=document.createElement('script');s.src='scena3d.js';s.onload=scena;s.onerror=bez;document.body.append(s)}
+  if(!IO)bez();else if(document.readyState==='complete')wczytaj();else addEventListener('load',wczytaj);
+
+  if(mysz&&!spokoj){
+    A('[data-tilt]').forEach(function(k){var s=+k.dataset.tilt,c=k.firstElementChild;k.addEventListener('mousemove',function(e){var r=k.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*2*s+'deg');c.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*2*s+'deg')});k.addEventListener('mouseleave',function(){c.style.removeProperty('--ry');c.style.removeProperty('--rx')})});
+    A('.cel').forEach(function(k){k.addEventListener('mousemove',function(e){var r=k.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;k.style.setProperty('--gx',x*100+'%');k.style.setProperty('--gy',y*100+'%');k.style.setProperty('--ry',(x-.5)*12+'deg');k.style.setProperty('--rx',-(y-.5)*12+'deg')});k.addEventListener('mouseleave',function(){k.style.removeProperty('--ry');k.style.removeProperty('--rx')})});
+    var ku=document.createElement('div'),kx=-99,ky=-99,ux=-99,uy=-99;ku.className='kursor';ku.setAttribute('aria-hidden','true');document.body.append(ku);
+    addEventListener('mousemove',function(e){kx=e.clientX;ky=e.clientY;ku.classList.toggle('nad',!!e.target.closest('a,button,summary,label'))});
+    (function k(){ux+=(kx-ux)*.18;uy+=(ky-uy)*.18;ku.style.transform='translate('+ux+'px,'+uy+'px)';requestAnimationFrame(k)})();
+  }
+
+  // TRASA PO BANKACH
+  var NS='http://www.w3.org/2000/svg',ile=4,tryb='sam',droga=$('#droga'),pieszy=$('#pieszy'),dl=0,s0=0,MAX=6,banki=[],nitki=[];
+  function el(n,a,r){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);r.append(e);return e}
+  for(var i=0;i<MAX;i++){var g=el('g',{'class':'b'},$('#banki'));el('path',{d:'M-32 -10L0 -32L32 -10V-3H-32zM-26 2h9v20h-9zM-4.5 2h9v20h-9zM17 2h9v20h-9zM-33 25h66v9h-66z',fill:'#135D54'},g);banki.push(g);nitki.push(el('line',{x1:320,y1:252},$('#nitki')))}
+  for(i=2;i<=MAX;i++){var b=document.createElement('button');b.type='button';b.textContent=i;b.dataset.n=i;$('#ile div').append(b)}
+  function odm(n,a,b){return n<5?a:b}
+  function rysuj(){
+    var P=[[56,320]],d='M56 320';
+    banki.forEach(function(g,i){
+      var jest=i<ile,x=tryb==='sam'?120+(ile>1?i*400/(ile-1):0):320+(i-(ile-1)/2)*92,y=tryb==='sam'?(i%2?245:75):80;
+      if(!jest){x=584;y=200}
+      g.style.transform='translate('+x+'px,'+y+'px)';g.style.opacity=jest?1:0;
+      nitki[i].setAttribute('x2',x);nitki[i].setAttribute('y2',y+36);nitki[i].style.opacity=jest?1:0;
+      if(jest&&tryb==='sam')P.push([x,y+40]);
+    });
+    if(tryb==='rm')P.push([320,360]);
+    P.push([584,320]);
+    for(var i=1;i<P.length;i++){var a=P[i-1],c=P[i],mx=(a[0]+c[0])/2;d+=' C'+mx+' '+a[1]+' '+mx+' '+c[1]+' '+c[0]+' '+c[1]}
+    droga.setAttribute('d',d);dl=droga.getTotalLength();s0=0;
+    $('#nitki').style.opacity=tryb==='rm'?1:0;$('#biurko').style.opacity=tryb==='rm'?1:0;$('#biurko').style.scale=tryb==='rm'?1:.4;
+    A('#tryb button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===tryb)});
+    A('#ile button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.n===ile)});
+    var W=tryb==='sam'?[[ile,odm(ile,'osobne rozmowy','osobnych rozmów')],[ile,'razy te same pytania o dochody'],[ile,odm(ile,'oferty do porównania w domu','ofert do porównania w domu')]]:[[1,'rozmowa przy kawie'],[1,'raz opowiadasz o dochodach'],[1,'porównanie, w nim oferty wielu banków']];
+    $('#wynik').innerHTML=W.map(function(x){return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'}).join('');
+    $('#tryb').classList.toggle('rm',tryb==='rm');if(M3){M3.ustaw(ile,tryb);if(M3.st)M3.st()}
+    if(spokoj)stoi(0);
+  }
+  function stoi(l){var q=droga.getPointAtLength(l);pieszy.setAttribute('cx',q.x);pieszy.setAttribute('cy',q.y)}
+  $('#tryb').onclick=function(e){var t=e.target.dataset.t;if(t){tryb=t;rysuj()}};
+  $('#ile').onclick=function(e){var n=+e.target.dataset.n;if(n){ile=n;rysuj()}};
+  rysuj();
+  if(!spokoj&&IO){var gra=false,pop=0;
+    new IntersectionObserver(function(w){var v=w[w.length-1].isIntersecting;if(v&&!gra){gra=true;pop=0;requestAnimationFrame(idz)}else if(!v)gra=false}).observe($('#mapasvg'));
+    function idz(t){if(!gra)return;if(pop)s0+=Math.min(60,t-pop)*.17;pop=t;if(s0>dl+150)s0=0;stoi(Math.min(s0,dl));requestAnimationFrame(idz)}
+  }
+
+  // jeden film naraz
+  A('.film').forEach(function(f){var v=f.querySelector('video');
+    f.querySelector('.graj').onclick=function(){A('video').forEach(function(x){if(x!==v)x.pause()});f.classList.add('gra');f.parentNode.classList.add('gra');v.controls=true;v.play();v.focus()};
+    v.addEventListener('ended',function(){f.classList.remove('gra');f.parentNode.classList.remove('gra');v.controls=false;v.load()});
+  });
+
+  // FORMULARZ KROK PO KROKU
+  var CEL=['mieszkanie','dom','refinansowanie','firma'],KIEDY=['Na kiedy?',['Jak najszybciej','Do 3 miesięcy','Później','Jeszcze się zastanawiam']];
+  var Q1=['Na co potrzebujesz kredytu?',['Mieszkanie','Dom, budowa, działka','Refinansowanie','Firma']];
+  var Q2={
+    mieszkanie:['Masz już upatrzone mieszkanie?',['Tak, mam wybrane','Oglądam oferty','Dopiero zaczynam']],
+    dom:['Co planujesz?',['Zakup domu','Budowę domu','Zakup działki','Jeszcze nie wiem']],
+    refinansowanie:['Co chcesz zmienić w swoim kredycie?',['Wysokość raty','Rodzaj oprocentowania','Okres spłaty','Jeszcze nie wiem']],
+    firma:['Na co kredyt dla firmy?',['Lokal lub nieruchomość','Rozwój firmy','Inny cel']]
+  };
+  var form=$('#form'),cel='',krok=0,odp=[];
+  function pokaz(ruch){
+    var ost=krok===3,q=[Q1,Q2[cel],KIEDY][krok],e=ost?$('#dane'):$('#pytanie');
+    $('#pytanie').hidden=ost;$('#dane').hidden=!ost;$('#wstecz').hidden=!krok;$('#blad').textContent='';
+    $('#ktory').textContent=ost?'Ostatni krok':'Pytanie '+(krok+1)+' z 3';$('#pasek').style.width=(krok+1)*25+'%';
+    A('.cel').forEach(function(k){k.setAttribute('aria-pressed',k.dataset.c===cel)});
+    if(ost)$('#skrot').textContent=odp.join(' · ');
+    else{$('#tresc').textContent=q[0];var o=$('#opcje');o.textContent='';q[1].forEach(function(x,i){var b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed',odp[krok]===x);b.onclick=function(){if(krok===0)ustaw(i);else odp[krok]=x;krok++;pokaz('wejdz')};o.append(b)})}
+    if(ruch){e.classList.remove('wejdz','wroc');void e.offsetWidth;e.classList.add(ruch);e.querySelector('h3').focus({preventScroll:true})}
+  }
+  function ustaw(i){if(cel!==CEL[i]){cel=CEL[i];odp=[Q1[1][i]]}}
+  $('#wstecz').onclick=function(){krok--;pokaz('wroc')};
+  A('.cel').forEach(function(k){k.addEventListener('click',function(){
+    if(!form.contains($('#pytanie')))return;
+    ustaw(CEL.indexOf(k.dataset.c));krok=1;pokaz('wejdz');
+    setTimeout(function(){form.scrollIntoView({block:'center',behavior:spokoj?'auto':'smooth'})},350);
+  })});
+  pokaz();
+
+  // WYSYŁKA: ten sam skrypt co strona pozyskowa (pozysk-strona/zgloszenia-mail.gs), mail na biuro@ z dopiskiem KREDYT
+  var WYSYLKA='https://script.google.com/macros/s/AKfycby0iof9vYUuKgV7nmEoTm0eLAQCTtQqsrYiPQrZlL7iBlpBeT6_TtztFhBGmqoqEhM/exec',otwarto=Date.now(),wysyla=false;
+  function zrodlo(){var q=new URLSearchParams(location.search);return ['strona-kredyt'].concat(['utm_source','utm_campaign','utm_content'].map(function(k){return q.get(k)})).filter(Boolean).join('/').slice(0,110)}
+  function dziekujemy(im){form.innerHTML='<h3 tabindex="-1"></h3><p>Mamy Twoje zgłoszenie. <b>Oddzwonimy w ciągu 24 godzin.</b></p><p>Masz upatrzone mieszkanie? Zachowaj ogłoszenie, przyda się na rozmowie.</p><p>Wolisz nie czekać? <a href="tel:+48668169986"><b>668 169 986</b></a></p>';var h=form.querySelector('h3');h.textContent='Dziękujemy, '+im+'!';h.focus({preventScroll:true});form.scrollIntoView({block:'center',behavior:spokoj?'auto':'smooth'})}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();if(krok<3||wysyla)return;
+    var im=$('#imie').value.trim(),tel=$('#telefon').value.replace(/\D/g,'').replace(/^48(?=\d{9}$)/,''),b=$('#blad'),g=form.querySelector('[type=submit]');
+    b.textContent=im.length<2?'Wpisz imię.':tel.length!==9?'Wpisz numer telefonu, 9 cyfr.':!$('#zgoda').checked?'Zaznacz zgodę, żebyśmy mogli oddzwonić.':'';
+    if(b.textContent)return;
+    if($('#www').value||Date.now()-otwarto<3000)return dziekujemy(im); // automat, nie człowiek
+    var d=new FormData();
+    d.append('imie',im);d.append('telefon',tel);d.append('zgoda','1');d.append('uslugi','KREDYT: '+cel);d.append('odpowiedzi',odp.join(', '));d.append('zrodlo',zrodlo());
+    wysyla=true;g.disabled=true;g.textContent='Wysyłam…';
+    fetch(WYSYLKA,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(r){
+      if(!r.ok)throw new Error('odrzucone');
+      if(window.fbq)fbq('track','Lead',{content_name:'Strona kredyt'});
+      dziekujemy(im);
+    }).catch(function(x){console.warn('formularz',x.message);wysyla=false;g.disabled=false;g.textContent='Umów rozmowę';b.textContent='Nie udało się wysłać. Spróbuj jeszcze raz albo zadzwoń: 668 169 986.'});
+  });
+
+  // PIKSEL META: wczytuje się dopiero po zgodzie
+  function pamiec(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  function piksel(){
+    if(window.fbq)return;
+    !function(f,b,e,v,n,t,s){n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','1686041022234729');fbq('track','PageView');
+  }
+  var ck=$('#cookie');
+  if(pamiec('rm_cookie')==='tak')piksel();else if(!pamiec('rm_cookie'))ck.hidden=false;
+  $('#ck-tak').onclick=function(){pamiec('rm_cookie','tak');ck.hidden=true;piksel()};
+  $('#ck-nie').onclick=function(){pamiec('rm_cookie','nie');ck.hidden=true};
+})();
+</script>
+</body>
+</html>
