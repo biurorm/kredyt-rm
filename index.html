@@ -481,7 +481,7 @@ footer a{color:var(--m)}
   </div>
 </div></section>
 
-<footer><div class="w"><img src="img/logo-biale.svg" alt="Biuro RM Nieruchomości" loading="lazy"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
+<footer><div class="w"><img src="img/logo-biale.svg" alt="Biuro RM Nieruchomości" loading="lazy"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a><br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
 <div class="mob" id="mob" hidden><a class="btn szklo" href="tel:+48668169986">Zadzwoń</a><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
 <div class="cookie" id="cookie" hidden>Używamy plików cookie Meta, żeby mierzyć, czy nasze reklamy działają. Możesz się nie zgodzić, strona zadziała tak samo. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a><div><button type="button" id="ck-tak">Zgadzam się</button><button type="button" id="ck-nie">Tylko niezbędne</button></div></div>
 
@@ -653,6 +653,8 @@ footer a{color:var(--m)}
     !function(f,b,e,v,n,t,s){n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init','1686041022234729');fbq('track','PageView');
   }
+  // KLIK W TELEFON: liczony w Meta jako Contact, tylko po zgodzie
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.fbq)fbq('track','Contact',{content_name:'Strona kredyt'})});
   var ck=$('#cookie');
   if(pamiec('rm_cookie')==='tak')piksel();else if(!pamiec('rm_cookie'))ck.hidden=false;
   $('#ck-tak').onclick=function(){pamiec('rm_cookie','tak');ck.hidden=true;piksel()};
