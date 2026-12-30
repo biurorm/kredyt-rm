@@ -65,7 +65,7 @@ section{position:relative;padding:130px 0}
 #lot3d.jest{opacity:1}
 .zapas{display:none;position:absolute;right:8%;bottom:0;height:80%;width:auto}
 .bez3d .zapas{display:block}
-.kadr:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,26,20,.93) 0%,rgba(6,26,20,.66) 32%,transparent 58%),linear-gradient(0deg,rgba(6,26,20,.7),transparent 26%)}
+.kadr:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,26,20,.95) 0%,rgba(6,26,20,.88) 30%,rgba(6,26,20,.6) 43%,transparent 60%),linear-gradient(0deg,rgba(6,26,20,.7),transparent 26%)}
 .faza{position:absolute;z-index:2;left:max(40px,calc((100vw - 1320px)/2));top:50%;width:min(620px,48vw);transform:translateY(-46%);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s,translate .8s var(--e);translate:0 40px}
 .faza.on{opacity:1;visibility:visible;translate:none}
 h1{font-size:clamp(42px,5.3vw,84px);line-height:1}
@@ -189,7 +189,8 @@ h1 .s>span{display:inline-block}
 
 /* FILMY */
 .filmy{display:grid;grid-template-columns:1.12fr 1fr;gap:70px;align-items:center}
-.cytat{font:600 clamp(24px,2.5vw,36px)/1.25 Clash,Inter,sans-serif;letter-spacing:-.01em;color:var(--m);margin:30px 0 20px}
+.noc .rola{color:var(--m)}.nat+.filmy{margin-top:110px}
+.cytat{font:600 clamp(24px,2.5vw,36px)/1.25 Clash,Inter,sans-serif;letter-spacing:-.01em;color:var(--m);margin:0 0 20px}
 .telefony{display:flex;gap:30px;justify-content:center;perspective:1500px}
 .telefony>div{flex:1;max-width:270px}
 .tel3{transform:rotateY(14deg) rotateX(4deg);transition:transform .7s var(--e)}
@@ -219,7 +220,7 @@ address span{display:block;font-size:16px;font-weight:400;color:rgba(255,255,255
 .wizyt .akcje{gap:12px}.wizyt .btn{padding:17px 24px;font-size:16px}
 
 /* FORMULARZ */
-.panel{position:relative;overflow:hidden;border-radius:44px;padding:76px 70px;color:#fff;background:radial-gradient(ellipse at 10% 0%,#1f6350 0%,#0b2e23 55%,#061a14 100%);display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.panel{position:relative;overflow:hidden;overflow:clip;border-radius:44px;padding:76px 70px;color:#fff;background:radial-gradient(ellipse at 10% 0%,#1f6350 0%,#0b2e23 55%,#061a14 100%);display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
 .panel:before{content:"";position:absolute;width:760px;height:760px;left:-260px;bottom:-460px;border-radius:50%;background:radial-gradient(circle,rgba(159,232,212,.25),transparent 65%)}
 .panel>*{position:relative}
 .panel h2{font-size:clamp(34px,3.9vw,56px)}
@@ -293,7 +294,7 @@ footer a{color:var(--m)}
   /* na telefonie nic nie jest przypięte: lot gra sam */
   .lot{height:auto}
   .kadr{position:relative;height:max(100svh,860px)}
-  .kadr:after{background:linear-gradient(180deg,rgba(6,26,20,.88) 0%,rgba(6,26,20,.8) 45%,transparent 60%,transparent 76%,rgba(6,26,20,.94) 90%)}
+  .kadr:after{background:linear-gradient(180deg,rgba(6,26,20,.88) 0%,rgba(6,26,20,.8) 45%,transparent 57%,transparent 88%,rgba(6,26,20,.9) 100%)}
   .faza{left:20px;right:20px;width:auto;top:88px;transform:none}
   .faza.f2{top:auto;bottom:22px;width:auto;text-align:center}
   .faza.f2 h2{font-size:29px}.faza.f2 p.o{font-size:16px;margin:6px auto 0;max-width:none}.faza.f2 .akcje{display:none}
@@ -320,6 +321,7 @@ footer a{color:var(--m)}
   .ekran{transform:none;min-height:236px;padding:20px}
   .kdol .btn{width:100%}
   .cele{gap:12px;margin-top:36px}.cel{padding:10px 16px 20px;border-radius:24px}.i3{width:130px;height:130px}.cel b{font-size:19px}.cel>span:last-child{font-size:14.5px}
+  .nat+.filmy{margin-top:56px}.filmy{gap:44px}
   .telefony{gap:16px}.tel3,.telefony>div+div .tel3{transform:none}.telefony>div+div .fopis{margin-top:22px}.film{border-radius:26px;box-shadow:0 0 0 4px #10241c,0 0 0 5px rgba(159,232,212,.5)}.fopis{font-size:15.5px;margin-top:22px}
   .biuro{display:block;min-height:0}
   .biuro .f{position:relative;height:330px;inset:auto;object-position:24% 50%}
@@ -387,7 +389,6 @@ footer a{color:var(--m)}
       <div class="tryb" id="tryb"><button type="button" data-t="sam" aria-pressed="true">Na własną rękę</button><button type="button" data-t="rm" aria-pressed="false">Z ekspertem w RM</button></div>
       <fieldset class="ile" id="ile"><legend>Liczba banków</legend><div></div></fieldset>
       <ul class="wynik" id="wynik" aria-live="polite"></ul>
-      <div class="cta" style="margin-top:32px"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
     </div>
   </div>
 </div></section>
@@ -400,7 +401,7 @@ footer a{color:var(--m)}
       <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">3</div><h3>Kompletujemy<small>i przekazujemy wniosek do banku</small></h3><p>Mówimy, jakie dokumenty przynieść i czego jeszcze brakuje.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Twoja teczka</div><ul class="lista"><li style="--n:1">Dochody</li><li style="--n:2">Dokumenty mieszkania</li><li style="--n:3">Wniosek kredytowy</li></ul></div></div></article>
       <article class="kk"><div class="kt"><div class="nr" aria-hidden="true">4</div><h3>Prowadzimy<small>do wypłaty i do kluczy</small></h3><p>Umowę z bankiem czytamy razem z Tobą, zanim ją podpiszesz.</p></div><div class="kw" aria-hidden="true"><div class="ekran"><div class="tt">Droga do kluczy</div><ul class="lista"><li style="--n:1">Decyzja banku</li><li style="--n:2">Umowa</li><li style="--n:3">Wypłata</li><li style="--n:4">Klucze</li></ul></div></div></article>
   </div>
-  <div class="w kdol" style="width:100%"><p class="uw">Szacunek zdolności nie jest decyzją kredytową. Decyzję podejmuje bank.</p><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
+  <div class="w kdol" style="width:100%"><p class="uw">Szacunek zdolności nie jest decyzją kredytową. Decyzję podejmuje bank.</p></div>
 </div></section>
 
 <section class="noc" data-sek><i class="linia"></i><div class="w">
@@ -412,26 +413,46 @@ footer a{color:var(--m)}
       <button type="button" class="cel rv" data-karta data-c="refinansowanie" aria-pressed="false" style="--d:0.16s"><span class="i3" data-ikona="waga"><img src="img/balance_scale.webp" alt=""></span><b>Refinansowanie</b><span>kredyt, który już spłacasz</span></button>
       <button type="button" class="cel rv" data-karta data-c="firma" aria-pressed="false" style="--d:0.24s"><span class="i3" data-ikona="bank"><img src="img/bank.webp" alt=""></span><b>Firma</b><span>kredyt firmowy</span></button>
   </div>
-  <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
 </div></section>
 
-<section class="jasny" data-sek><div class="w nat">
+<section id="rozmowa" data-sek><div class="w"><div class="panel noc rv">
+  <div>
+    <h2 class="mk"><span>Trzy pytania <em>i oddzwaniamy</em></span></h2>
+    <p>Odpowiedz i zostaw numer. <b>Oddzwonimy w ciągu 24 godzin.</b> Rozmowa do niczego nie zobowiązuje.</p>
+    <p><span class="gratis">Bezpłatnie: eksperta wynagradza bank</span></p>
+    <p style="margin-top:34px">Wolisz od razu porozmawiać?<br><a class="numer" href="tel:+48668169986">668 169 986</a></p>
+    <p>Albo przyjdź na kawę:<br><b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro</b></p>
+  </div>
+  <form class="form" id="form" novalidate>
+      <div class="postep"><span id="ktory">Pytanie 1 z 3</span><i><b id="pasek"></b></i></div>
+      <div id="pytanie" class="krok"><h3 id="tresc" tabindex="-1">Wybierz cel kredytu</h3><div class="wyb" id="opcje"></div></div>
+      <div id="dane" class="krok" hidden>
+        <h3 tabindex="-1">Na jaki numer oddzwonić?</h3>
+        <p class="skrot" id="skrot"></p>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="www">Nie wypełniaj</label><input id="www" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="r2"><div><label class="et" for="imie">Imię</label><input id="imie" type="text" autocomplete="given-name" maxlength="60"></div><div><label class="et" for="telefon">Telefon</label><input id="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
+        <label class="zg"><input type="checkbox" id="zgoda"><span>Zgadzam się, żeby Biuro RM Nieruchomości i współpracujący z nim Ekspert Finansowy zadzwonili do mnie w sprawie kredytu.</span></label>
+        <button class="btn" type="submit">Umów rozmowę</button>
+        <p class="blad" id="blad" role="alert"></p>
+        <p class="ile24">Oddzwonimy w ciągu 24 godzin.</p>
+        <p class="drobne">Administratorem danych jest Biuro RMNieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer przekażemy Ekspertowi Finansowemu, który zajmie się Twoim zgłoszeniem. Zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
+      </div>
+      <button type="button" class="wstecz" id="wstecz" hidden>← Wróć do poprzedniego pytania</button>
+    </form>
+</div></div></section>
+
+<section class="noc" data-sek><i class="linia"></i><div class="w nat">
   <div class="port rv" data-tilt="6"><div><img class="f" src="img/natalia-biuro.webp" alt="Natalia Wesołowska, Ekspert Finansowy" loading="lazy" width="1000" height="1195" data-py><img class="podpis" src="img/podpis-natalia.png" alt=""></div></div>
   <div>
     <h2 class="mk"><span>Z Natalią <em>porozmawiasz o kredycie</em></span></h2>
     <p class="rola rv">Natalia Wesołowska, Ekspert Finansowy. Zastaniesz ją na miejscu w naszym biurze.</p>
     <p class="rv">Ponad 20 lat w bankowości i finansach, od 2012 roku w pośrednictwie kredytowym. Zna kredyt od strony banku i od strony klienta.</p>
     <p class="rv">Szacuje zdolność, porównuje oferty wielu banków i przedstawia Ci te, które pasują do Twojej sytuacji. Ty decydujesz. Pomaga też, gdy bank odmówił.</p>
-    <ul class="rv"><li>kredyt na mieszkanie, dom, działkę i budowę</li><li>szacowanie zdolności, zanim zaczniesz szukać</li><li>dokumenty i wniosek kredytowy</li><li>refinansowanie</li></ul>
-    <div class="rv"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
   </div>
-</div></section>
-
-<section class="noc" data-sek><i class="linia"></i><div class="w filmy">
+</div><div class="w filmy">
   <div>
-    <h2 class="mk"><span>Najpierw <em>posłuchaj Natalii</em></span></h2>
     <p class="cytat rv">„Najbardziej lubię moment, kiedy dzwonię do klienta i mówię: mamy to! Kredyt przyznany!”</p>
-    <p class="rv">Dwa krótkie filmy: kim jest i jak pracuje.</p>
+    <p class="rv">Posłuchaj Natalii w dwóch krótkich filmach: kim jest i jak pracuje.</p>
     <div class="cta rv" style="margin:32px 0 26px"><a class="btn" href="#rozmowa">Umów rozmowę <i>→</i></a></div>
     <p class="uw rv">Głos zadający pytania i muzyka w filmach zostały wygenerowane z użyciem AI.</p>
   </div>
@@ -448,33 +469,7 @@ footer a{color:var(--m)}
   <div class="akcje"><a class="btn" href="#rozmowa">Umów się na kawę</a><a class="btn szklo" href="https://www.google.com/maps/search/?api=1&amp;query=Szarych%20Szereg%C3%B3w%202C%2C%2082-300%20Elbl%C4%85g" target="_blank" rel="noopener">Prowadź do biura</a></div>
 </div></div></section>
 
-<section id="rozmowa" data-sek><div class="w"><div class="panel noc rv">
-  <div>
-    <h2 class="mk"><span>Trzy pytania <em>i oddzwaniamy</em></span></h2>
-    <p>Odpowiedz i zostaw numer. <b>Oddzwonimy w ciągu 24 godzin.</b> Rozmowa do niczego nie zobowiązuje.</p>
-    <p><span class="gratis">Bezpłatnie: eksperta wynagradza bank</span></p>
-    <p style="margin-top:34px">Wolisz od razu porozmawiać?<br><a class="numer" href="tel:+48668169986">668 169 986</a></p>
-    <p>Albo przyjdź na kawę:<br><b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro</b></p>
-  </div>
-  <form class="form" id="form" novalidate>
-      <div class="postep"><span id="ktory">Pytanie 1 z 3</span><i><b id="pasek"></b></i></div>
-      <div id="pytanie" class="krok"><h3 id="tresc" tabindex="-1">Na co potrzebujesz kredytu?</h3><div class="wyb" id="opcje"></div></div>
-      <div id="dane" class="krok" hidden>
-        <h3 tabindex="-1">Na jaki numer oddzwonić?</h3>
-        <p class="skrot" id="skrot"></p>
-        <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="www">Nie wypełniaj</label><input id="www" type="text" tabindex="-1" autocomplete="off"></div>
-        <div class="r2"><div><label class="et" for="imie">Imię</label><input id="imie" type="text" autocomplete="given-name" maxlength="60"></div><div><label class="et" for="telefon">Telefon</label><input id="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
-        <label class="zg"><input type="checkbox" id="zgoda"><span>Zgadzam się, żeby Biuro RM Nieruchomości i współpracujący z nim Ekspert Finansowy zadzwonili do mnie w sprawie kredytu.</span></label>
-        <button class="btn" type="submit">Umów rozmowę</button>
-        <p class="blad" id="blad" role="alert"></p>
-        <p class="ile24">Oddzwonimy w ciągu 24 godzin.</p>
-        <p class="drobne">Administratorem danych jest Biuro RMNieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer przekażemy Ekspertowi Finansowemu, który zajmie się Twoim zgłoszeniem. Zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
-      </div>
-      <button type="button" class="wstecz" id="wstecz" hidden>← Wróć do poprzedniego pytania</button>
-    </form>
-</div></div></section>
-
-<section class="jasny" data-sek style="padding-top:30px"><div class="w faq">
+<section class="jasny" data-sek><div class="w faq">
   <h2 class="mk"><span>Zanim zadzwonisz</span></h2>
   <div>
       <details class="rv"><summary>Ile kosztuje Wasza pomoc?</summary><p>Dla Ciebie jest bezpłatna: eksperta wynagradza bank, w którym uruchomisz kredyt. Nie pobieramy od Ciebie opłat za pośrednictwo kredytowe.</p></details>
@@ -605,7 +600,7 @@ footer a{color:var(--m)}
 
   // FORMULARZ KROK PO KROKU
   var CEL=['mieszkanie','dom','refinansowanie','firma'],KIEDY=['Na kiedy?',['Jak najszybciej','Do 3 miesięcy','Później','Jeszcze się zastanawiam']];
-  var Q1=['Na co potrzebujesz kredytu?',['Mieszkanie','Dom, budowa, działka','Refinansowanie','Firma']];
+  var Q1=['Wybierz cel kredytu',['Mieszkanie','Dom, budowa, działka','Refinansowanie','Firma']];
   var Q2={
     mieszkanie:['Masz już upatrzone mieszkanie?',['Tak, mam wybrane','Oglądam oferty','Dopiero zaczynam']],
     dom:['Co planujesz?',['Zakup domu','Budowę domu','Zakup działki','Jeszcze nie wiem']],
