@@ -545,7 +545,7 @@ footer a{color:var(--m)}
       try{var P={};A('.ety').forEach(function(e){P[e.dataset.e]=e});M3=RM3D.mapa($('#mapa3d'),P);$('#mapa').classList.add('jest');M3.rozmiar();M3.ustaw(ile,tryb);if(spokoj){var st=function(){M3.rys(1,true)};st();M3.st=st}else petla($('#mapa'),function(t){M3.rys(t)});RM3D.ikony()}catch(e){console.warn('3d',e.message)}
     },{rootMargin:'700px'});z.observe($('#mapa'));z.observe($('#cele'));
   }
-  function wczytaj(){var s=document.createElement('script');s.src='scena3d.js';s.onload=scena;s.onerror=bez;document.body.append(s)}
+  function wczytaj(){var s=document.createElement('script');s.src='scena3d.js?v=2';s.onload=scena;s.onerror=bez;document.body.append(s)}
   if(!IO)bez();else if(document.readyState==='complete')wczytaj();else addEventListener('load',wczytaj);
 
   if(mysz&&!spokoj){
